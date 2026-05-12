@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BioMind IA | Monitor de Bem-Estar</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="dashboard">
+        <aside class="sidebar">
+            <div class="logo">BioMind <span>IA</span></div>
+            <div class="metrics-panel">
+                <p>Níveis Cognitivos</p>
+                <div class="metric-item">
+                    <label>Foco</label>
+                    <div class="bar"><div class="fill" id="focusBar" style="width: 50%;"></div></div>
+                </div>
+                <div class="metric-item">
+                    <label>Energia</label>
+                    <div class="bar"><div class="fill" id="energyBar" style="width: 50%;"></div></div>
+                </div>
+            </div>
+            <div class="sidebar-footer">PJC 2026</div>
+        </aside>
+
+        <main class="chat-container">
+            <header class="chat-header">
+                <h3>Análise em Tempo Real</h3>
+                <span id="sentimentBadge">Aguardando Dados</span>
+            </header>
+
+            <div id="chat-flow" class="chat-flow">
+                <div class="msg bot">Olá! Insira seus dados abaixo para que eu possa analisar seu equilíbrio digital e emocional.</div>
+            </div>
+
+            <div class="input-area">
+                <div class="selectors">
+                    <select id="emocao">
+                        <option value="">Emoção...</option>
+                        <option value="feliz">😊 Feliz</option>
+                        <option value="ansioso">😰 Ansioso</option>
+                        <option value="estressado">😡 Estressado</option>
+                        <option value="triste">😢 Triste</option>
+                    </select>
+                    
+                    <input type="number" id="tempoTela" placeholder="Horas de tela">
+                    
+                    <select id="sono">
+                        <option value="">Sono...</option>
+                        <option value="bom">😴 Bom</option>
+                        <option value="regular">😐 Regular</option>
+                        <option value="ruim">😫 Ruim</option>
+                    </select>
+                </div>
+                <button id="sendBtn">Analisar com BioMind IA</button>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
